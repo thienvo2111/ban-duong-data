@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "2026-12-20",
-  "createdAt": "2026-12-20T22:25:50Z",
-  "count": 8603,
-  "file": "vn-poi-2026-12-20.json.gz",
-  "bytes": 164852,
-  "sha256": "17f029f4cbffed8c5c08cd66768d90e314aa12d9f3c0aac27e0e38f4a94ea9a3",
+  "version": "2026-12-27",
+  "createdAt": "2026-12-27T22:52:44Z",
+  "count": 8639,
+  "file": "vn-poi-2026-12-27.json.gz",
+  "bytes": 165625,
+  "sha256": "8612b8bf8726928a40e3b04f4ce5d32f489e97a08693f29d0c0bee66f7c1dcd3",
   "license": "ODbL-1.0",
   "attribution": "© OpenStreetMap contributors"
 }
